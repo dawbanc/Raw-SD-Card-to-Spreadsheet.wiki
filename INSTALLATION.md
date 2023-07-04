@@ -1,0 +1,1 @@
+Placeholder for a more detailed installation page
