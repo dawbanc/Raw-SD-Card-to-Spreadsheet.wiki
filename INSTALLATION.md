@@ -1,1 +1,0 @@
-Placeholder for a more detailed installation doc.
