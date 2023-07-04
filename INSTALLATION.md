@@ -10,4 +10,4 @@ If not already done install Python (version 3 or higher is required). Python can
 Python packages are installed by using `pip install [package-name]`. So do this for the following packages:
 ###### &nbsp;&nbsp;&nbsp;&nbsp; 1. pyyaml
 
-
+#### 4. Run the Program
